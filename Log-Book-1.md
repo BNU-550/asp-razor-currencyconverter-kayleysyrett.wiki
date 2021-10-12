@@ -11,7 +11,6 @@ is entered.
 
 https://github.com/BNU-550/asp-razor-currencyconverter-kayleysyrett.git
 
-![](file:///C:/Users/kayle/OneDrive/Desktop/Uni%202021/1st%20Semester/Derek%20-%20Web%20Applications/RazorPageCurrencyConverter/ScreenShot.JPG)
 
 
 
