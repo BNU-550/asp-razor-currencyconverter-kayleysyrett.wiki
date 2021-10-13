@@ -18,7 +18,7 @@ https://github.com/BNU-550/asp-razor-currencyconverter-kayleysyrett.git
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+https://github.com/BNU-550/asp-razor-currencyconverter-kayleysyrett/commit/70761ade75c62541f0341024e014bff63952b451
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
