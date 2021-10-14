@@ -12,7 +12,7 @@ is entered.
 https://github.com/BNU-550/asp-razor-currencyconverter-kayleysyrett.git
 
 
-****GET DEREK TO SHOW HOW TO ADD SCREEN SHOTS OF RAZOR PAGE INTO WIKI*****
+![](https://user-images.githubusercontent.com/73078305/137315836-ac0879f3-99c5-437b-8b84-cba6a14d8a8f.JPG)
 
 ## Task 2 (4 marks)
 
