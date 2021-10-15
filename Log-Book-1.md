@@ -27,6 +27,8 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 https://github.com/BNU-550/asp-razor-currencyconverter-kayleysyrett/commit/70761ade75c62541f0341024e014bff63952b451
 
+![](https://user-images.githubusercontent.com/73078305/137315856-1643ed3e-51f5-4d62-872f-8c44b884e759.JPG)
+
 ![](https://user-images.githubusercontent.com/73078305/137315860-2801e7df-256a-4bbc-b2ec-7311d9c68fe7.JPG)
 
 ![](https://user-images.githubusercontent.com/73078305/137315862-08200b38-cdc0-44ec-a9eb-10ca2dcf3aff.JPG)
