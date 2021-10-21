@@ -44,11 +44,11 @@ The client side refers to the front end - web browser.
 The server side refers to the backend - where the data is stored. 
 
 ## Question 4 (2 marks)
-What is the purpose of a database in a web application?
-
-[INSERT ANSWER HERE]
+Databases are used to search, sort and filter information to present to the user following their web requests. They also support requests from web browsers by performing calculations on the data. 
 
 ## Question 5 (4 marks)
+https://www.telerik.com/blogs/razor-pages-the-natural-successor-to-web-forms
+https://stackoverflow.com/questions/11380607/asp-net-webforms-vs-asp-net-websiterazor-vs-asp-net-mvc
+
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
 
-[INSERT ANSWER HERE]
