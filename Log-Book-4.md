@@ -1,16 +1,18 @@
 ASP.Net Software Tools
 
 ## Question 1 (12 marks) – Explain Git
-1. What is it?
-2. What is commit, push and pull
-3. What is clone
-4. What is branching
-5. What is a pull request
-6. What is an Issue
+1. What is it? - Git tracks changes in files and is generally used by programmers to share and collaborate on their work
+2. What is commit, push and pull - commit is the change in the git, push updates your committed changes from your local repository, pull is used to fetch and download content from the remote repository and updates the local repo. 
+3. What is clone - this pulls down a full copy of the repository data
+4. What is branching - There can be one or more branches in a repository with a unique name and set of code
+5. What is a pull request - This lets other people know about any changes that you have pushed to a branch in a repository in Github.
+6. What is an Issue - Allows work to be tracked, during development and people to take on tasks suitable to their skill set. 
 
 [INSERT ANSWER HERE]
 
-## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
+## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. - 
+
+This is the process of minimising code in webpages and script files, this in turn reduces load times and bandwidth usage on websites. Thus improving the sites speed, quality and overall user experience. 
 
 [INSERT ANSWER HERE]
 
